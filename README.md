@@ -62,3 +62,8 @@ $$S = \int d^4x \sqrt{-g} \left[ \frac{R}{16\pi G} + \mathcal{L}_m(\psi, A_\mu, 
 **Auteur :** Jean-Etienne Lepoutre  
 **Année :** 2026  
 **Statut :** Cadre de Théorie Unifiée (ToE) validé.
+|                         |
+|   TOUS DROITS RÉSERVÉS  |
+|   © [Jean-Etienne LEPOUTRE]
+[2026] |
+|_________________________|
